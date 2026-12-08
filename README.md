@@ -6,7 +6,7 @@ Aplicación móvil desarrollada con Flutter y Dart para administrar los producto
 
 | Dato | Información |
 |---|---|
-| Aprendiz | [Nombre completo del aprendiz] |
+| Aprendiz | Luis Miguel Melo Muñoz |
 | Programa | Análisis y Desarrollo de Software |
 | Ficha | 3410385 |
 | Centro de formación | Centro de Gestión y Desarrollo Sostenible Surcolombiano |
